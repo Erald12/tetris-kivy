@@ -105,7 +105,3 @@ This needs Pillow and the DejaVu fonts. The script writes `icon.png` and `prespl
 - **Build fails in the toolchain step:** check the NDK and p4a settings in `buildozer.spec`.
 - **App closes on launch:** check that every folder under `src/` has an `__init__.py`. Crashes now show a traceback on screen.
 - **Old icon still shows:** uninstall the app, then install the new APK.
-
-## License
-
-Add a license here if you plan to share the project.

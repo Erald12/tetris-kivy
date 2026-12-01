@@ -17,7 +17,7 @@ fullscreen = 0
 # insets in src/ui/layout.py and pads the HUD and dock, so fullscreen stays 0.
 android.api = 35
 android.minapi = 24
-android.ndk = 28c
+android.ndk = 25b
 android.archs = arm64-v8a
 android.accept_sdk_license = True
 android.allow_backup = False
